@@ -78,7 +78,6 @@ h1>span{overflow:hidden;padding:0 .04em .16em 0;margin-bottom:-.16em;white-space
 .hero-stage{isolation:isolate}.hero-panel{z-index:1}.scroll-badge{z-index:0}
 html:not(.js) .scroll-badge{display:none}
 html:not(.js) .collage{display:none}
-.nav [aria-current]::before{transform:scale(1)!important}
 html:not(.js) .hero-panel{padding-bottom:clamp(48px,7vw,110px)}
 
 .curve-up{position:relative}
