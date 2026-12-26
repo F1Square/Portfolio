@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StackIt | Abhi Bhingradiya</title>
+<meta name="description" content="A place to ask questions, answer them, and find the ones already solved.">
+<meta name="author" content="Abhi Bhingradiya">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:title" content="StackIt | Abhi Bhingradiya">
+<meta property="og:description" content="A place to ask questions, answer them, and find the ones already solved.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="script.js" defer></script>
+</head>
+<body class="inner">
+<a class="skip" href="#top">Skip to content</a>
+
+<div class="intro" aria-hidden="true"><p>Abhi<br>Bhingradiya</p></div>
+<div class="cursor" aria-hidden="true"><i></i><i></i><b></b></div>
+
+<aside class="side" id="side" aria-label="Menu" inert>
+  <nav><a href="index.html">Home</a><a href="projects.html">Projects</a><a href="about.html">About</a><a href="index.html#skills">Skills</a><a href="index.html#experience">Experience</a><a href="contact.html">Contact</a></nav>
+  <div class="side-end">
+    <a class="talk" href="mailto:abhib2706@gmail.com?subject=Schedule%20a%20call" data-call><span class="face" aria-hidden="true">AB</span><span>Let’s talk<small><i></i>Schedule a call</small></span></a>
+    <p><a href="https://www.linkedin.com/in/abhi-bhingradiya" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/F1Square" target="_blank" rel="noopener">GitHub</a></p>
+  </div>
+</aside>
+<button class="close" type="button" aria-label="Close menu" hidden><span></span><span></span></button>
+
+<nav class="pill" aria-label="Quick menu" inert>
+  <a href="index.html">Home</a><a href="projects.html">Projects</a><a class="pill-brand" href="index.html" aria-label="Home"><span class="orb"></span><span>Abhi</span></a><a href="about.html">About</a><a href="contact.html">Contact</a>
+</nav>
+
+<div class="page">
+<header class="nav">
+  <a class="brand" href="index.html"><span class="orb" aria-hidden="true"></span>Abhi</a>
+  <nav aria-label="Main"><a href="index.html">Home</a><a href="projects.html">Projects</a><a href="about.html">About</a><a href="index.html#experience">Experience</a><a href="contact.html">Contact</a></nav>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="side" aria-label="Open menu"><span></span><span></span></button>
+</header>
+
+<main id="top" style="--case:#2f43e0">
+  <section class="title"><div><p class="tag">(Q&amp;A platform)</p><h1><span>StackIt</span></h1></div><div class="intro-text"><p class="tag">(Introduction)</p><p>A place to ask questions, answer them, and find the ones already solved.</p></div></section>
+  <section class="case-hero"><div class="shot" aria-hidden="true"><div class="mock stk">
+          <div class="bar"><i></i><i></i><i></i><span>StackIt</span></div>
+          <div class="stk-body">
+            <div class="stk-top"><div>Search questions</div><span class="on">Newest</span><span>Unanswered</span></div>
+            <div class="stk-q"><em>2</em><div><b>How do I paginate a large collection?</b><span>mongodb</span><span>mongoose</span></div></div>
+            <div class="stk-q"><em>1</em><div><b>Where should input validation live?</b><span>express</span><span>rest-api</span></div></div>
+            <div class="stk-q"><em>0</em><div><b>When does an index slow down writes?</b><span>database</span></div></div>
+          </div>
+        </div></div></section>
+  <section class="case curve-up">
+    <div class="case-text">
+      <p class="tag">(Challenge)</p>
+      <p class="lead">A question and answer site is only useful if the right question is quick to find, even when the dataset is large.</p>
+      <p class="tag">(What I built)</p>
+      <ul><li>Backend search, filtering and pagination</li><li>RESTful APIs for the full-stack platform</li><li>Input validation and error handling on those APIs</li></ul>
+      <dl><div><dt>(Project)</dt><dd>StackIt</dd></div><div><dt>(Date)</dt><dd>May 2025</dd></div><div><dt>(Stack)</dt><dd>Node.js, Express.js, MongoDB, Mongoose, React</dd></div></dl>
+      <p class="note">The screens are drawings, not screenshots.</p>
+    </div>
+    <div class="case-shots"><div class="shot" aria-hidden="true"><div class="mock stk"><div class="bar"><i></i><i></i><i></i><span>StackIt</span></div><div class="pad"><b class="ttl">How do I paginate a large collection?</b><div class="answer"><em>2</em><div>Sort by an indexed field, then ask for the items after the last one you saw.<code>find({ _id: { $gt: last } }).limit(20)</code></div></div><div class="docline">Write your answer</div></div></div></div><div class="shot" aria-hidden="true"><div class="mock stk"><div class="bar"><i></i><i></i><i></i><span>StackIt</span></div><div class="pad"><div class="chips"><span class="on">mongodb</span><span class="on">Unanswered</span><span>express</span></div><div class="stk-q"><em>1</em><div><b>Can I index a field inside an array?</b><span>mongodb</span></div></div><div class="stk-q"><em>0</em><div><b>How do I model tags on a question?</b><span>mongodb</span><span>mongoose</span></div></div><div class="pager"><span>1</span><span>2</span><span class="on">3</span><span>4</span><span>5</span></div></div></div></div><div class="shot" aria-hidden="true"><div class="mock stk code"><div class="bar"><i></i><i></i><i></i><span>StackIt API</span></div><div class="pad"><pre><b>POST</b> /questions
+{ "title": "" }
+
+<b class="bad">400</b> Bad Request
+{
+  "field": "title",
+  "error": "Title is required"
+}</pre></div></div></div></div>
+  </section>
+  <section class="final">
+    <p class="tag">(Result)</p>
+    <div><p class="lead">Search, filtering and pagination on the backend reduced query response time by 50% on large datasets.</p><a class="btn" href="https://github.com/F1Square" target="_blank" rel="noopener">See my GitHub</a></div>
+  </section>
+  <a class="next" href="docuchat.html"><span class="tag">(Next project)</span><b>DocuChat</b></a>
+</main>
+
+<footer class="contact" id="contact">
+  <p class="tag">(Contact)</p>
+  <h2>Let’s talk.</h2>
+  <a class="mail" href="mailto:abhib2706@gmail.com">abhib2706@gmail.com</a>
+  <a class="btn light call-btn" href="mailto:abhib2706@gmail.com?subject=Schedule%20a%20call" data-call>Schedule call</a>
+  <button class="btn dim copy" type="button" data-copy="abhib2706@gmail.com" hidden>Copy email</button>
+  <div class="foot">
+    <p>Ahmedabad, Gujarat, India</p>
+    <p><a href="https://www.linkedin.com/in/abhi-bhingradiya" target="_blank" rel="noopener">LinkedIn</a> <a href="https://github.com/F1Square" target="_blank" rel="noopener">GitHub</a></p>
+    <p><a href="projects.html">Projects</a> <a href="about.html">About</a> <a href="contact.html">Contact</a></p>
+    <p>© 2026 Abhi Bhingradiya</p>
+  </div>
+</footer>
+</div>
+
+<dialog class="call" aria-label="Schedule a call"><button type="button" class="call-close" aria-label="Close">×</button><div class="call-body"></div><a class="call-out" target="_blank" rel="noopener">Open in a new tab</a></dialog>
+</body>
+</html>
